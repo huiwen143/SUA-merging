@@ -1,0 +1,1 @@
+"""Global daily precipitation fusion."""

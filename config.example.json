@@ -1,0 +1,19 @@
+{
+  "input_root": "/path/to/prepared_daily_inputs",
+  "output_root": "/path/to/fusion_results",
+  "start_month": "2021-01",
+  "end_month": "2025-09",
+  "workers": 10,
+  "compute_ranks": 4,
+  "tile_lat": 100,
+  "tile_lon": 100,
+  "min_samples": 101,
+  "ctc_threshold": 0.5,
+  "ctc_power": 1.5,
+  "monthly_small_total": 5.0,
+  "min_correlation": 0.1,
+  "compression": 1,
+  "gpcc_root": "/path/to/prepared_gpcc_monthly",
+  "monthly_correction": false,
+  "monthly_correction_passes": 1
+}
